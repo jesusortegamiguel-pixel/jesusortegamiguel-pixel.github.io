@@ -11,20 +11,59 @@ orden: 1
 
 ## 1. Introducción
 
-Un programa de computadora (o programa informático) es un conjunto de instrucciones ordenadas y escritas en un lenguaje de programación que le indica a la máquina qué tareas debe realizar y cómo resolver un problema específico
+Un programa de computadora (o programa informático) es un conjunto de instrucciones ordenadas y escritas en un lenguaje de programación que le indica a la máquina qué tareas debe realizar y cómo resolver un problema específico.
 
-## 2. Cómo se crea un programa
+La programación busca la solución automatizada a los diversos problemas subyacentes en el mundo real. Para lograr tal fin se siguien los siguientes pasos:
 
-La creación de un programa puede resumirse en tres pasos:
+- **Análisis:** Estudio y compresión del problema que queremos solucionar.
+- **Diseño:** Esquematización y creación de los pasos necesarios para solucionar el problema.
+- **Implementación:** Desarrollo de la solución en un sistema informático.
+- **Pruebas:** Reafirmación de que el resultado cumple los requisitos esperados.
 
-- **Código fuente:** el programador escribe las instrucciones en un lenguaje legible para los humanos (como Python, Java o C).
-- **Traducción o compilación:** Esas instrucciones se procesan para que la computadora las entienda en su propio lenguaje de máquina (ceros y unos).
-- **Ejecución:**  El procesador central ejecuta las órdenes paso a paso para ofrecer un resultado o una interfaz interactiva al usuario.
 
-## 3. Ejemplo de programa
+## 2. Ejemplo práctico
+
+Necesitamos un programa que calcule el consumo medio de un modelo de coche.
+
+### Análisis
+
+Estudiamos el problema para comprender qué necesitamos solucionar.
+
+Queremos crear un programa que calcule el consumo medio de un modelo de coche a partir de los datos registrados de cientos de ellos. Para ello, necesitamos conocer los consumos y calcular el promedio en litros por 100 kilómetros l/100km.
+
+### Diseño
+
+Organizamos los pasos que debe seguir el programa para resolver el problema.
+
+1. Registrar el consumo de un coche en l/100km.
+2. Repetir el paso 1 hasta tener 3 registros.
+3. Leer los registros almacenados.
+4. Sumar el valor de los registros.
+5. Dividir el resultado entre 3.
+6. Mostrar el resultado.
+
+### Implementación
+
+Convertimos el procedimiento diseñado en código utilizando un lenguaje de programación
+
+{% capture codigo %}
+let muestra1 = 5;
+let muestra2 = 6;
+let muestra3 = 7;
+
+let media = (muestra1 + muestra2 + muestra3) / 3;
+
+console.log("El consumo medio es:", media, "l/100km");
+{% endcapture %}
+
 {% include consola-js.html
-   titulo="Ejercicio 1 - Hola mundo"
-   descripcion="Muestra un mensaje por pantalla."
-   codigo='console.log("Hola, mundo");'
+   titulo="Consumo promedio"
+   codigo=codigo
 %}
 
+
+### Pruebas
+
+Comprobamos que el programa funciona correctamente con los resultados esperados. Si introducimos los datos:
+
+5, 6, 7 esperamos que el resultado sea 6. Ya que ``(5 + 6 + 7) / 3 = 6``.
