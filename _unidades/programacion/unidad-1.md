@@ -1,13 +1,14 @@
 ---
 layout: unidad
 slug: unidad-1
-title: El programa
+title: Introducción a la programación
 description: Introducción a programas informáticos
 asignatura: programacion
 orden: 1
+ras: []
 ---
 
-# Unidad 1. {{page.title}}
+# Unidad {{page.order}}. {{page.title}}
 
 ## 1. Introducción
 
@@ -21,7 +22,7 @@ La programación busca la solución automatizada a los diversos problemas subyac
 - **Pruebas:** Reafirmación de que el resultado cumple los requisitos esperados.
 
 
-## 2. Ejemplo práctico
+### 1.1. Ejemplo práctico
 
 Necesitamos un programa que calcule el consumo medio de un modelo de coche.
 

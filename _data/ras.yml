@@ -1,0 +1,45 @@
+
+- id: 1
+  descripcion: >-
+    Reconoce la estructura de un programa informático, identificando y
+    relacionando los elementos propios del lenguaje de programación utilizado.
+
+- id: 2
+  descripcion: >-
+    Escribe y prueba programas sencillos, reconociendo y aplicando los
+    fundamentos de la programación orientada a objetos.
+
+- id: 3
+  descripcion: >-
+    Escribe y depura código, analizando y utilizando las estructuras de
+    control del lenguaje.
+
+- id: 4
+  descripcion: >-
+    Desarrolla programas organizados en clases analizando y aplicando los
+    principios de la programación orientada a objetos.
+
+- id: 5
+  descripcion: >-
+    Realiza operaciones de entrada y salida de información, utilizando
+    procedimientos específicos del lenguaje y librerías de clases.
+
+- id: 6
+  descripcion: >-
+    Escribe programas que manipulen información seleccionando y utilizando
+    tipos avanzados de datos.
+
+- id: 7
+  descripcion: >-
+    Desarrolla programas aplicando características avanzadas de los lenguajes
+    orientados a objetos y del entorno de programación.
+
+- id: 8
+  descripcion: >-
+    Utiliza bases de datos orientadas a objetos, analizando sus características
+    y aplicando técnicas para mantener la persistencia de la información.
+
+- id: 9
+  descripcion: >-
+    Gestiona información almacenada en bases de datos manteniendo la integridad
+    y consistencia de los datos.

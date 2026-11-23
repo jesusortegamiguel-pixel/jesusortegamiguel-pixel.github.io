@@ -64,6 +64,8 @@ layout: default
 
     </nav>
 
+
+
     <article class="lesson-content">
         {{ content }}
 
@@ -76,6 +78,22 @@ layout: default
             <h2>Descargas</h2>
             {% include lista-descargas.html grupo=grupo_descargas %}
         </div>
+        {% endif %}
+
+        {% if page.ras.size > 0 %}
+        <h2>Resultados de aprendizaje</h2>
+        <ul>
+            {% for ra_id in page.ras %}
+            {% assign ra = site.data.ras | where: "id", ra_id | first %}
+
+            {% if ra %}
+            <li>
+                <strong>RA{{ ra.id }}.</strong>
+                {{ ra.descripcion }}
+            </li>
+            {% endif %}
+            {% endfor %}
+        </ul>
         {% endif %}
     </article>
 
