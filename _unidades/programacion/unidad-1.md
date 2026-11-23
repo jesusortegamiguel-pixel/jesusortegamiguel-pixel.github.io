@@ -8,9 +8,7 @@ orden: 1
 ras: []
 ---
 
-# Unidad {{page.order}}. {{page.title}}
-
-## 1. Introducción
+# 1. Introducción
 
 Un programa de computadora (o programa informático) es un conjunto de instrucciones ordenadas y escritas en un lenguaje de programación que le indica a la máquina qué tareas debe realizar y cómo resolver un problema específico.
 
@@ -22,7 +20,7 @@ La programación busca la solución automatizada a los diversos problemas subyac
 - **Pruebas:** Reafirmación de que el resultado cumple los requisitos esperados.
 
 
-### 1.1. Ejemplo práctico
+## 1.1. Ejemplo práctico
 
 Necesitamos un programa que calcule el consumo medio de un modelo de coche.
 

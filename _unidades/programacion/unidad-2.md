@@ -8,8 +8,6 @@ orden: 2
 ras: []
 ---
 
-# Unidad {{page.order}}. {{page.title}}
-
 ## Tipos de datos básicos
 
 - Int, Float, Stirng, Char

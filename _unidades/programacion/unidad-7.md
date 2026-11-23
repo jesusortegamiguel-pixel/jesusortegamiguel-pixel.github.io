@@ -7,8 +7,6 @@ asignatura: programacion
 orden: 7
 ---
 
-# Unidad {{page.order}}. {{page.title}}
-
 ## JDBC
 - PostgreSQL
 

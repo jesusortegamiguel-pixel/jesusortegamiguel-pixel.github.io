@@ -7,8 +7,6 @@ asignatura: programacion
 orden: 5
 ---
 
-# Unidad {{page.order}}. {{page.title}}
-
 ## Collections
 - ArrayList, HashMap, Set
 - LocalDateTime

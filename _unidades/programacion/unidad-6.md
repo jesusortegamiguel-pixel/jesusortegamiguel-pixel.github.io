@@ -7,8 +7,6 @@ asignatura: programacion
 orden: 6
 ---
 
-# Unidad {{page.order}}. {{page.title}}
-
 ## Ficheros
 - Entrada y salida de datos
 

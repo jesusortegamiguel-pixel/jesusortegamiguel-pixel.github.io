@@ -7,8 +7,6 @@ asignatura: programacion
 orden: 3
 ---
 
-# Unidad {{page.order}}. {{page.title}}
-
 ## Funciones
 
 - Funciones y parámetros

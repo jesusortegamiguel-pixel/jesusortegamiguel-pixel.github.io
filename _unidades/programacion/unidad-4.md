@@ -7,8 +7,6 @@ asignatura: programacion
 orden: 4
 ---
 
-# Unidad {{page.order}}. {{page.title}}
-
 ## Clases personalizadas
 - Constructores / Destructores
 - Métodos
