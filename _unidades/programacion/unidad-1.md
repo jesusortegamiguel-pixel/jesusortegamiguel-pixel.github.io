@@ -5,7 +5,7 @@ title: Introducción a la programación
 description: Introducción a programas informáticos
 asignatura: programacion
 orden: 1
-ras: []
+ras: [1,2,5]
 ---
 
 # 1. Introducción

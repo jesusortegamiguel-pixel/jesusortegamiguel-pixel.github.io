@@ -5,7 +5,7 @@ title: Tipos de datos y operaciones
 description: Tipos de datos, operaciones básicas, estructuras de control.
 asignatura: programacion
 orden: 2
-ras: []
+ras: [1,2,3,5]
 ---
 
 ## Tipos de datos básicos

@@ -5,6 +5,7 @@ title: Estructuras de datos avanzadas
 description: Collections, librerías, excepciones y gestión de dependencias básica (Maven).
 asignatura: programacion
 orden: 5
+ras: [4,6,7]
 ---
 
 ## Collections

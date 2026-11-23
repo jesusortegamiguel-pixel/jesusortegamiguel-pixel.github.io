@@ -5,6 +5,7 @@ title: Programación Orientada a Objetos
 description: Creación de clases, herencia, interfaces, paquetería y visibilidad.
 asignatura: programacion
 orden: 4
+ras: [2,4,7]
 ---
 
 ## Clases personalizadas

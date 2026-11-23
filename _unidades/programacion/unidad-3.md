@@ -5,6 +5,7 @@ title: Algoritmos, funciones y testing.
 description: Creación de algoritmos y funciones que permitan el desarrollo de una solución.
 asignatura: programacion
 orden: 3
+ras: [2,3,6]
 ---
 
 ## Funciones

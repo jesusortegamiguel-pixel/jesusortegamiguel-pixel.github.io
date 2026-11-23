@@ -5,6 +5,7 @@ title: Bases de Datos orientadas a Clases y entidades.
 description: Conexión con BD, persistencia de datos. Introducción a ORM (Hibernate) y JPA
 asignatura: programacion
 orden: 7
+ras: [5,7,8,9]
 ---
 
 ## JDBC

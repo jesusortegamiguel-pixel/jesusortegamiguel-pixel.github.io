@@ -5,6 +5,7 @@ title: Programación de UI
 description: Eventos, Observables, Suscripciones, Ficheros
 asignatura: programacion
 orden: 6
+ras: [4,5,7]
 ---
 
 ## Ficheros
