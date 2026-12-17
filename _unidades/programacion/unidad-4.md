@@ -2,21 +2,14 @@
 layout: unidad
 slug: unidad-4
 title: Programación Orientada a Objetos
-description: Creación de clases, herencia, interfaces, paquetería y visibilidad.
+description: Creación de clases simples, instanciación de objetos. Constructores, visibilidad de nmétodos, encapsulación, modularidad.
 asignatura: programacion
 orden: 4
-ras: [2,4,7]
+ras: [2,4]
 ---
 
-## Clases personalizadas
+# Clases personalizadas
 - Constructores / Destructores
 - Métodos
 - Visibilidad de métodos y variables
 - Uso de clases
-
-## Herencia
-- Superclases
-
-## Abstracción e interfaces
-- Clases abstractas
-- Interfaces

@@ -5,20 +5,23 @@ title: Estructuras de datos avanzadas
 description: Collections, librerías, excepciones y gestión de dependencias básica (Maven).
 asignatura: programacion
 orden: 5
-ras: [4,6,7]
+ras: [6]
 ---
 
-## Collections
+# Collections
 - ArrayList, HashMap, Set
+- Colas, Pilas
 - LocalDateTime
 
-## Programación funcional
+
+
+<!-- # Programación funcional
 - Streams
 - Interfaces funcionales
 
-## Librerías
+# Librerías
 - Gson
 - ZXing (generar QR)
 
-## Gestión de librerías con Maven
-- Maven y Pom.xml
+# Gestión de librerías con Maven
+- Maven y Pom.xml -->

@@ -2,10 +2,10 @@
 layout: unidad
 slug: unidad-1
 title: Introducción a la programación
-description: Introducción a programas informáticos
+description: Conceptos básicos de programación.
 asignatura: programacion
 orden: 1
-ras: [1,2,5]
+ras: [1]
 ---
 
 # 1. Introducción
@@ -87,12 +87,3 @@ Para poder dar instrucciones a un ordenador utilizamos diferentes lenguajes de p
 </figure>
 
 En este curso nos centraremos en los lenguajes de programación de alto nivel, usaremos Java y, en ocasiones, Javascript. Es importante conocer la diferencia entre ambos pues, Java es un lenguaje que debe ser compilado para su ejecución, Javascript por el contrario es un lenguaje interpretado que se ejecuta sin existir un proceso previo dedicado a la compilación. En kel navegador web haremos uso de éste último.
-
-## 2.1 Sintaxis
-### 2.1.1 Ejecución secuencial
-### 2.1.2 Variables
-### 2.1.3 Contexto de variables
-
-## 2.2 
-### 2.1.4 Input y output de datos
-### 2.1.5 Ejecución

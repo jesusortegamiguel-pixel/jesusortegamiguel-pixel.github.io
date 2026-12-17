@@ -1,11 +1,11 @@
 ---
 layout: unidad
 slug: unidad-3
-title: Algoritmos, funciones y testing.
-description: Creación de algoritmos y funciones que permitan el desarrollo de una solución.
+title: Estructuras de control.
+description: Condicionales, bucles, control de flujo y depuración.
 asignatura: programacion
 orden: 3
-ras: [2,3,6]
+ras: [3]
 ---
 
 ## Funciones

@@ -1,15 +1,19 @@
 ---
 layout: unidad
 slug: unidad-6
-title: Programación de UI
-description: Eventos, Observables, Suscripciones, Ficheros
+title: Programación Orientada a Objetos avanzada
+description: Herencia, polimorfismo, interfaces, excepciones
 asignatura: programacion
 orden: 6
-ras: [4,5,7]
+ras: [7]
 ---
 
-## Ficheros
-- Entrada y salida de datos
+# Herencia
+- Superclases
 
-## Java UI (Swing)
-- Eventos y acciones
+# Abstracción e interfaces
+- Clases abstractas
+- Interfaces
+
+# Excepciones
+- Try catch
