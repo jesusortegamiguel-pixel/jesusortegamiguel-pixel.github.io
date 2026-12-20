@@ -81,13 +81,176 @@ Puede abarcar varias líneas
 */{% endcapture %}
 
 {% include editor-fijo.html
-   archivo="ejemplo_variables.java"
+   archivo="ejemplo_comentarios.java"
    codigo=codigo
 %}
 
 # Estructuras de control
 
-- If, For, Switch, While
+Las estructuras de control nos permiten manejar y alterar el flujo de ejecución del programa. Podremos ejecutar líneas de código de forma condicional o incluso repetir dichas ejecuciones.
+
+## If Else
+
+La estructura de control más común es `if else`, en caso de darse como cierta una condición, todo el código que se englobe en el contexto del `if` será ejecutado. Podemos añadir un contexto `else` para que se ejecute únicamente si la condición no se cumple.
+
+{% capture codigo %}if (condicion) {
+   // Código a ejecutar si condicion == true
+} else { // El bloque else es opcional
+   // Código a ejecutar si condicion == false
+}{% endcapture %}
+{% include editor-fijo.html
+   archivo="snippet_ifelse.java"
+   codigo=codigo
+%}
+
+{% capture codigo %}if (x > 10) {
+   System.out.println("El valor X es mayor que 10");
+} else {
+   System.out.println("El valor X NO es mayor que 10");
+}{% endcapture %}
+{% include editor-fijo.html
+   archivo="ejemplo_ifelse.java"
+   codigo=codigo
+%}
+
+## Switch
+
+La estructura `switch` cumple el trabajo de seleccionar un bloque de código en función de un valor.
+
+{% capture codigo %}switch (valor) {
+   case "A":
+      // Código a ejecutar si valor == "A"
+      break; // Finalizamos el contexto y salimos de la estructura de control
+   case "B":
+   case "C":
+      // Código a ejecutar si valor == "B" o valor == "C"
+      // Como no existe un `break` entre ambos `case` la estructura de control continúa su ejecución
+      break;
+   default:
+      // Código a ejecutar si valor no cumple ninguno de los `case`
+}{% endcapture %}
+{% include editor-fijo.html
+   archivo="snippet_switch.java"
+   codigo=codigo
+%}
+
+ Por ejemplo podríamos querer añadir un suplemento de precio de un restaurante en función del día de la semana.
+
+ {% capture codigo %}float precio = 10.5f;
+ String dia = "viernes";
+ 
+ switch (dia) {
+   case "viernes":
+      precio = precio * 1.1f;
+      break;
+   case "sabado":
+      precio = precio * 1.2f;
+      break;
+   case "domingo":
+      precio = precio * 0.9f;
+      break;
+}{% endcapture %}
+{% include editor-fijo.html
+   archivo="ejemplo_switch.java"
+   codigo=codigo
+%}
+
+## While
+
+La estructura `while` nos permite repetir la ejecución de un bloque de código siempre y cuando la condición de repetición se cumpla.
+Debido a la posibilidad de que se generen bucles infinitos, debemos definir una condición de escape.
+
+{% capture codigo %}while(condicion) {
+   // Código que se ejecutara mientras la condicion sea `true`
+}{% endcapture %}
+{% include editor-fijo.html
+   archivo="snippet_while.java"
+   codigo=codigo
+%}
+
+En el siguiente ejemplo vamos a mostrar el valor de `contador` por consola siempre que su valor sea inferior a 10.
+
+{% capture codigo %}int contador = 0;
+while(contador < 10) {
+   System.out.println(contador);
+
+   // Incrementamos el valor de contador
+   contador = contador + 1;
+}{% endcapture %}
+{% include editor-fijo.html
+   archivo="ejemplo_while.java"
+   codigo=codigo
+%}
+
+
+### Do while
+
+La estructura `do while` es similar a `while` con la única diferencia de que al menos nos aseguramos que el bloque de código se ejecuta, por lo menos, una vez.
+{% capture codigo %}do {
+   // Código que se ejecutara mientras la condicion sea `true`
+} while(condicion);{% endcapture %}
+{% include editor-fijo.html
+   archivo="snippet_dowhile.java"
+   codigo=codigo
+%}
+
+## For
+
+La estructura de control `for` nos permite crear bucles en el programa de forma similar a `while`. Sin embargo su construcción es más compacta.
+El bucle `for` cuenta con tres partes en su definicion:
+- **Sentencia inicial:** Código que se ejecutará antes de la primera iteración del bucle.
+- **Condición:** Condición que ha de cumplirse para que se ejecute el bloque de código definido.
+- **Sentencia final:** Código que se ejecutará al final de cada iteración del bucle, justo antes de evaluar la `condicion`.
+
+{% capture codigo %}for(/* sentencia inicial */; /* condicion */; /* sentencia final */) {
+   // Código que se ejecutara mientras la condicion sea `true`
+}{% endcapture %}
+{% include editor-fijo.html
+   archivo="snippet_for.java"
+   codigo=codigo
+%}
+
+Podemos crear el mismo código contador que hemos creado con la estructura `while` pero con la estructura `for`:
+{% capture codigo %}for(int contador = 0; contador < 10; contador++) {
+   System.out.println(contador);
+}{% endcapture %}
+{% include editor-fijo.html
+   archivo="ejemplo_for.java"
+   codigo=codigo
+%}
+
+
+### Comparación de While y For
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 1em;">
+   <div style="flex: 1 1 300px;">
+      <h2>Ejemplo con While</h2>
+{% capture codigo %}int contador = 0;
+while(contador < 10) {
+   System.out.println(contador);
+
+   // Incrementamos el valor de contador
+   contador = contador + 1;
+}{% endcapture %}
+{% include editor-fijo.html
+   archivo="ejemplo_while.java"
+   codigo=codigo
+%}
+   </div>
+
+   <div style="flex: 1 1 300px;">
+      <h2>Ejemplo con For</h2>
+{% capture codigo %}for(int contador = 0; contador < 10; contador++) {
+   System.out.println(contador);
+}{% endcapture %}
+{% include editor-fijo.html
+   archivo="ejemplo_for.java"
+   codigo=codigo
+%}
+   </div>
+
+</div>
+
+
 
 # Tipos de datos Array
 
